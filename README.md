@@ -4,6 +4,16 @@
 
 ---
 
+## 📸 效果展示
+
+### VRChat 影厅内实机效果（2K 超高清 + 实时滚动弹幕）
+![VRChat 影厅实机效果](assets/vrc_preview.jpg)
+
+### Apple Liquid Glass 网页控制台（一键切画质 / 开关弹幕）
+![Apple Liquid Glass 网页控制台](assets/webui_preview.png)
+
+---
+
 ## ✨ 核心特性
 
 - **开箱即用（小白零门槛）**：Release 整合包内置便携版 Python + FFmpeg + Node.js，解压后直接双击 `Start.bat`，自动打开浏览器控制台，**无需安装任何软件或配置环境变量**。
